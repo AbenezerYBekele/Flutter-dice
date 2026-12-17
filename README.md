@@ -52,7 +52,3 @@ dart format --output=none --set-exit-if-changed . # formatting check
 ```
 
 GitHub Actions runs formatting, analysis, tests and a web build on every push and pull request.
-
-## License
-
-[MIT](LICENSE)
