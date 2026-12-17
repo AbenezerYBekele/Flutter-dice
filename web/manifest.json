@@ -1,11 +1,11 @@
 {
-    "name": "dicee3",
-    "short_name": "dicee3",
+    "name": "Flutter Dice",
+    "short_name": "Dice",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Roll a pair of dice by tapping or shaking.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
